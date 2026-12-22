@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Icecosta1
-- 👀 I’m interested in C++ and all things 3D printing
-- 🌱 I’m currently learning C++
+- 👀 I’m interested in all things 3D printing
+- I like to code with AI as an hobby
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
 - 😄 Pronouns: Mr/He
